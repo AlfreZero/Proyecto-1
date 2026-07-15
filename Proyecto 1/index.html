@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Pro POO</title>
+    <!-- Vinculación con el archivo de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <!-- Pantalla de la calculadora -->
+        <div class="display">
+            <div id="previous-operand" class="previous-operand"></div>
+            <div id="current-operand" class="current-operand">0</div>
+        </div>
+
+        <!-- Contenedor de botones -->
+        <div class="buttons">
+            <!-- Fila 1: Limpiar y Borrar -->
+            <button class="btn-clear span-two" onclick="calculator.clear()">AC</button>
+            <button class="btn-delete" onclick="calculator.delete()">DEL</button>
+            <button class="btn-operator" onclick="calculator.chooseOperation('/')">/</button>
+
+            <!-- Fila 2: Números y Multiplicación -->
+            <button class="btn-number" onclick="calculator.appendNumber('7')">7</button>
+            <button class="btn-number" onclick="calculator.appendNumber('8')">8</button>
+            <button class="btn-number" onclick="calculator.appendNumber('9')">9</button>
+            <button class="btn-operator" onclick="calculator.chooseOperation('*')">*</button>
+
+            <!-- Fila 3: Números y Suma -->
+            <button class="btn-number" onclick="calculator.appendNumber('4')">4</button>
+            <button class="btn-number" onclick="calculator.appendNumber('5')">5</button>
+            <button class="btn-number" onclick="calculator.appendNumber('6')">6</button>
+            <button class="btn-operator" onclick="calculator.chooseOperation('+')">+</button>
+
+            <!-- Fila 4: Números y Resta -->
+            <button class="btn-number" onclick="calculator.appendNumber('1')">1</button>
+            <button class="btn-number" onclick="calculator.appendNumber('2')">2</button>
+            <button class="btn-number" onclick="calculator.appendNumber('3')">3</button>
+            <button class="btn-operator" onclick="calculator.chooseOperation('-')">-</button>
+
+            <!-- Fila 5: Punto, Cero e Igual -->
+            <button class="btn-number" onclick="calculator.appendNumber('.')">.</button>
+            <button class="btn-number" onclick="calculator.appendNumber('0')">0</button>
+            <button class="btn-equals span-two" onclick="calculator.compute()">=</button>
+
+            <!-- Fila 6: Operaciones Especiales (Potencias y Raíz) -->
+            <button class="btn-special" onclick="calculator.computeSpecial('x²')">x²</button>
+            <button class="btn-special" onclick="calculator.computeSpecial('x³')">x³</button>
+            <button class="btn-special" onclick="calculator.computeSpecial('√')">√</button>
+            <button class="btn-special" onclick="calculator.computeSpecial('n!')">n!</button>
+
+            <!-- Fila 7: Fibonacci -->
+            <button class="btn-special span-two" onclick="calculator.computeSpecial('Fib')">Fibonacci</button>
+        </div>
+    </div>
+    <!-- Vinculación con la lógica JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+
+</body>
+</html>
